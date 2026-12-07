@@ -40,15 +40,14 @@ RallyManager is shared under the **0BSD License**. You may use, copy, modify, an
 - `RallyManager_User_Manual_Draft_v1.pdf` — initial user manual draft.
 - `LICENSE` — 0BSD license.
 - `RELEASE_NOTES.md` — first-release notes template.
-- `GITHUB_PUBLISHING_GUIDE.md` — instructions for publishing the project.
 
 **Important:** The manual is an initial draft prepared from screenshots and descriptions. Some exact button behavior, formulas, ranking rules, and compatibility details have not been independently verified against the workbook file. Please report corrections or issues through the repository's Issues page, if enabled.
 
 ### Optional support
 
-RallyManager is free. If you find it useful and would like to support the creator, an optional donation link may be added here:
+RallyManager is free. If you find it useful and would like to support the creator:
 
-**Donation link:** [Add your Ko-fi or other donation URL]
+**Donation link:** [[Add your Ko-fi or other donation URL]](https://ko-fi.com/biboy23)
 
 Donations are voluntary and are not required to download or use RallyManager.
 
